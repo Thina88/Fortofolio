@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0f172a;
+  color: aliceblue;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #1e293b;
+  box-shadow: 0 4px 6px -1px;
+  z-index: 1000;
+}
+.navbar {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.2rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #38bdf8;
+}
+.menu-links {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+}
+.menu-links a {
+  font-size: 1rem;
+  font-weight: 400;
+  transition: color 0.3s ease;
+}
+.menu-links a:hover {
+  color: #38bdf8;
+}
+section {
+  padding: 6rem 2rem 4rem 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  scroll-margin-top: 80px;
+}
+.section-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 3rem;
+  color: #38bdf8;
+}
+.hero-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+  min-height: 70vh;
+}
+.hero-text {
+  flex: 1;
+}
+.hero-text h1 {
+  font-size: 3rem;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+.hero-text span {
+  color: #38bdf8;
+}
+.hero-text p {
+  font-size: 1.1rem;
+  color: #94a3b8;
+  margin-bottom: 2rem;
+}
+.btn {
+  display: inline-block;
+  background-color: #38bdf8;
+  color: #0f172a;
+  padding: 0.8rem 2rem;
+  border-radius: 50px;
+  font-weight: 600;
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease;
+}
+.btn:hover {
+  background-color: #0ea5e9;
+  transform: translateY(-3px);
+}
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+.profile-img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: 6px solid #38bdf8;
+  object-fit: cover;
+  box-shadow: 0 10px 25px -5px rgba(56, 189, 248, 0.3);
+}
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+.skill-card {
+  background-color: #1e293b;
+  padding: 2.5rem 2rem;
+  border-radius: 12px;
+  text-align: center;
+  width: 280px;
+  border: 1px solid #334155;
+  transition:
+    transform 8.3s ease,
+    border-color 0.3s ease;
+}
+.skill-card:hover {
+  transform: translateY(-8px);
+  border-color: #38bdf8;
+}
+.skill-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+.skill-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.8rem;
+  color: #f8fafc;
+}
+.skill-card p {
+  font-size: 0.9rem;
+  color: #94a3b8;
+}
+
